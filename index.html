@@ -6,179 +6,146 @@
 <title>Abhishek Manoj — Software Engineer</title>
 <meta name="description" content="Abhishek Manoj, Software Engineer from Kerala, India. Python, Django, Flask, Flutter, AI/LLM & RAG, SQL and data analytics.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f4eee1;--paper2:#ece2cd;--ink:#17251d;--pine:#1d3b2a;--moss:#5c7563;--clay:#c05621;--clay2:#9c4221;--sand:#e3d5b8;--line:rgba(23,37,29,.16)}
+:root{--paper:#f6efe0;--ink:#182620;--pine:#1d3b2a;--clay:#c05621;--amber:#e9a13b;--sage:#7d917f;--line:rgba(24,38,32,.16)}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
+body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 ::selection{background:var(--clay);color:#fff}
 #progress{position:fixed;top:0;left:0;height:4px;background:var(--clay);width:0;z-index:100}
-nav{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(244,238,225,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav .in{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:14px 22px}
-.logo{font-family:Fraunces,serif;font-weight:900;font-size:1.3rem}.logo span{color:var(--clay)}
-nav .links{display:flex;gap:24px;font-size:.93rem;font-weight:600;color:var(--pine)}
+nav{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(246,239,224,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1220px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:14px 24px}
+.logo{font-family:Fraunces,serif;font-weight:900;font-size:1.35rem}.logo span{color:var(--clay)}
+nav .links{display:flex;gap:26px;font-weight:600;font-size:.94rem}
 nav .links a:hover{color:var(--clay)}
 @media(max-width:720px){nav .links{display:none}}
-.wrap{max-width:1180px;margin:auto;padding:0 22px}
-.btn{padding:12px 22px;border-radius:999px;font-weight:700;border:1.5px solid var(--ink);display:inline-block;transition:.25s;background:transparent}
+.btn{padding:12px 24px;border-radius:999px;font-weight:700;border:1.5px solid var(--ink);display:inline-block;transition:.25s}
 .btn:hover{transform:translateY(-3px);background:var(--ink);color:var(--paper)}
 .btn.main{background:var(--clay);border-color:var(--clay);color:#fff;box-shadow:0 14px 30px rgba(192,86,33,.35)}
-.btn.main:hover{background:var(--clay2)}
-/* HERO — cinematic frame */
-.hero{padding:118px 0 0}
-.frame{position:relative;border-radius:26px;overflow:hidden;min-height:82vh;display:flex;align-items:flex-end;box-shadow:0 40px 90px rgba(23,37,29,.35)}
-.frame .bgimg{position:absolute;inset:-12% 0;background:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2000&auto=format&fit=crop') center/cover;will-change:transform;transform:scale(1.12)}
-.frame .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,32,24,.18) 0%,rgba(18,32,24,.32) 42%,rgba(14,26,19,.88) 82%)}
-.frame .cap{position:relative;z-index:2;color:#f7f2e4;padding:44px;width:100%}
-@media(max-width:700px){.frame .cap{padding:28px 22px}}
-.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(244,238,225,.14);border:1px solid rgba(244,238,225,.4);backdrop-filter:blur(8px);padding:7px 15px;border-radius:999px;font-size:.85rem;font-weight:600}
-.dot{width:9px;height:9px;border-radius:50%;background:#7fc97f;animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(127,201,127,0)}100%{box-shadow:0 0 0 0 rgba(127,201,127,0)}}
-h1{font-family:Fraunces,serif;font-size:clamp(2.8rem,8vw,5.6rem);line-height:.98;font-weight:900;letter-spacing:-.015em;margin:18px 0 10px}
-h1 em{font-style:italic;color:#f0b27a}
-.role{font-family:'JetBrains Mono',monospace;font-size:clamp(.98rem,2.5vw,1.28rem);color:#ffd9ae;min-height:1.7em}
+.btn.main:hover{background:#9c4221}
+.wrap{max-width:1220px;margin:auto;padding:0 24px}
+/* ===== BOLD HERO ===== */
+.hero{position:relative;padding:138px 0 40px;overflow:hidden}
+.hero .ghost{position:absolute;top:86px;left:50%;transform:translateX(-50%);font-family:Fraunces,serif;font-weight:900;font-size:clamp(6rem,19vw,17rem);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(29,59,42,.16);white-space:nowrap;pointer-events:none;user-select:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1.5px solid var(--ink);padding:7px 16px;border-radius:999px;font-size:.85rem;font-weight:700;background:#fffaf0}
+.dot{width:9px;height:9px;border-radius:50%;background:#4c9a5f;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(76,154,95,0)}100%{box-shadow:0 0 0 0 rgba(76,154,95,0)}}
+h1{font-family:Fraunces,serif;font-weight:900;font-size:clamp(3.4rem,9.5vw,7.2rem);line-height:.92;letter-spacing:-.02em;margin:22px 0 6px;color:var(--pine)}
+h1 .it{display:block;font-style:italic;color:var(--clay);margin-left:.7em}
+.role{font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--clay);font-size:clamp(1rem,2.4vw,1.25rem);min-height:1.7em;margin-top:14px}
 .role::after{content:'▋';animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
-.hero p{color:#e8dfca;max-width:600px;font-size:1.05rem;margin:12px 0 24px}
+.hero p{max-width:560px;color:#3d5045;font-size:1.08rem;margin:14px 0 28px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn.light{border-color:#f4eee1;color:#f4eee1}.btn.light:hover{background:#f4eee1;color:var(--ink)}
-.portrait{width:190px;height:240px;object-fit:cover;border-radius:18px;border:5px solid #f4eee1;box-shadow:0 24px 50px rgba(0,0,0,.45);transform:rotate(3deg);transition:transform .35s}
-.portrait:hover{transform:rotate(0) scale(1.04)}
-@media(max-width:820px){.portrait{display:none}}
-/* wave divider */
-.wave{display:block;width:100%;height:90px;margin:-6px 0 -2px}
-.wave path{animation:waveMove 7s ease-in-out infinite alternate}
-@keyframes waveMove{from{transform:translateX(-26px)}to{transform:translateX(26px)}}
-/* film strip — wavy moving frames */
-.strip-zone{padding:26px 0 6px;overflow:hidden}
-.strip-label{font-family:'JetBrains Mono',monospace;letter-spacing:.16em;font-size:.78rem;font-weight:700;color:var(--clay);text-transform:uppercase;margin-bottom:16px}
-.strip{display:flex;gap:18px;width:max-content;will-change:transform;padding:26px 0}
-.shot{width:340px;height:215px;border-radius:16px;overflow:hidden;position:relative;flex:none;box-shadow:0 22px 44px rgba(23,37,29,.28);will-change:transform}
-.shot img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.08)}
-.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;color:#fff;font-weight:700;font-size:.95rem;background:linear-gradient(transparent,rgba(10,20,14,.85))}
-.shot figcaption small{display:block;font-weight:500;color:#e8dfca;font-size:.8rem}
-@media(max-width:700px){.shot{width:270px;height:175px}}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:34px 0 6px}
-.stat{background:#fffaf0;border:1px solid var(--line);border-radius:18px;padding:22px;text-align:center;box-shadow:0 10px 26px rgba(23,37,29,.07)}
-.stat b{font-family:Fraunces,serif;font-size:2.15rem;display:block;color:var(--pine)}
-.stat span{color:var(--moss);font-size:.9rem;font-weight:600}
-section{padding:72px 0 8px}
-.kicker{font-family:'JetBrains Mono',monospace;color:var(--clay);font-weight:700;letter-spacing:.15em;text-transform:uppercase;font-size:.82rem}
-h2{font-family:Fraunces,serif;font-size:clamp(2rem,4.6vw,3rem);font-weight:900;line-height:1.08;letter-spacing:-.015em;margin:8px 0 14px;color:var(--pine)}
-h2 em{font-style:italic;color:var(--clay)}
-.sub{color:#44564a;max-width:770px;margin-bottom:30px;font-size:1.03rem}
-.reveal{opacity:0;transform:translateY(44px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1)}
-.reveal.in{opacity:1;transform:none}
-.skills{display:flex;flex-wrap:wrap;gap:10px}
-.skill{padding:9px 17px;border-radius:999px;background:#fffaf0;border:1.5px solid var(--line);font-weight:600;font-size:.93rem;transition:.22s;cursor:default}
-.skill:hover{transform:translateY(-4px) rotate(-1.5deg);background:var(--pine);color:var(--paper);border-color:var(--pine)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;perspective:1200px}
-.card{position:relative;background:#fffaf0;border:1px solid var(--line);border-radius:22px;padding:28px;overflow:hidden;transform-style:preserve-3d;transition:border-color .25s,box-shadow .25s;will-change:transform;box-shadow:0 12px 30px rgba(23,37,29,.07)}
-.card:hover{border-color:var(--clay);box-shadow:0 26px 50px rgba(23,37,29,.16)}
-.icon{font-size:1.9rem;margin-bottom:14px;display:block;transform:translateZ(38px)}
-.card h3{font-family:Fraunces,serif;font-size:1.32rem;margin-bottom:9px;color:var(--pine);transform:translateZ(30px)}
-.card p{color:#44564a;font-size:.97rem;transform:translateZ(22px)}
-.tech{margin-top:15px;font-family:'JetBrains Mono',monospace;font-size:.78rem;color:var(--clay);font-weight:700;letter-spacing:.04em}
-.card a.more{display:inline-block;margin-top:13px;font-weight:700;color:var(--pine)}
-.card a.more:hover{color:var(--clay)}
-/* cinematic wide panels */
-.cine{position:relative;border-radius:26px;overflow:hidden;min-height:460px;display:flex;align-items:flex-end;margin-top:26px;box-shadow:0 34px 70px rgba(23,37,29,.3)}
-.cine .bgimg{position:absolute;inset:-14% 0;background-size:cover;background-position:center;will-change:transform}
-.cine .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,32,24,.05),rgba(14,26,19,.86) 85%)}
-.cine .cap{position:relative;z-index:2;color:#f7f2e4;padding:40px;max-width:820px}
-@media(max-width:700px){.cine .cap{padding:28px 22px}}
-.cine h3{font-family:Fraunces,serif;font-size:clamp(1.6rem,3.6vw,2.3rem);margin-bottom:10px}
-.cine p,.cine li{color:#e8dfca}
-.cine ul{margin:12px 0 0 20px}.cine li{margin-bottom:7px}
-.panel{background:#fffaf0;border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:0 12px 30px rgba(23,37,29,.07)}
-.contact{text-align:center;padding:92px 22px 84px}
-.contact h2{font-size:clamp(2.4rem,6vw,3.8rem)}
-footer{background:var(--pine);color:#d9e2d2;padding:30px 22px;text-align:center;font-size:.92rem}
-
-/* 3D character presenter */
-.presenter{position:relative;width:300px;flex:none}
-.presenter img{width:100%;border-radius:24px;border:5px solid #f4eee1;box-shadow:0 28px 56px rgba(0,0,0,.5);display:block;animation:presentBob 5s ease-in-out infinite}
-@keyframes presentBob{0%,100%{transform:translateY(0) rotate(1.2deg)}50%{transform:translateY(-12px) rotate(-.6deg)}}
-.bubble{position:absolute;top:-26px;left:-118px;width:215px;background:#fffaf0;color:var(--ink);border-radius:16px;padding:13px 15px;font-size:.9rem;font-weight:600;line-height:1.45;box-shadow:0 18px 38px rgba(0,0,0,.35);z-index:3}
-.bubble::after{content:'';position:absolute;right:-9px;bottom:26px;border:10px solid transparent;border-left-color:#fffaf0;border-right:0}
+.char-zone{position:relative;display:flex;justify-content:center}
+.char-zone .blob{position:absolute;width:88%;aspect-ratio:1;border-radius:46% 54% 58% 42%/48% 44% 56% 52%;background:linear-gradient(140deg,var(--amber),var(--clay));opacity:.9;animation:morph 10s ease-in-out infinite}
+@keyframes morph{0%,100%{border-radius:46% 54% 58% 42%/48% 44% 56% 52%;transform:rotate(0)}50%{border-radius:58% 42% 44% 56%/42% 58% 42% 58%;transform:rotate(6deg)}}
+.char-zone img{position:relative;width:min(430px,86vw);border-radius:28px;box-shadow:0 36px 72px rgba(24,38,32,.35);transform:rotate(2.5deg);animation:bob 6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:rotate(2.5deg) translateY(0)}50%{transform:rotate(1deg) translateY(-14px)}}
+.bubble{position:absolute;z-index:3;top:6px;left:-6px;background:#fffaf0;border:1.5px solid var(--ink);border-radius:16px;padding:12px 16px;font-weight:700;font-size:.92rem;box-shadow:6px 6px 0 var(--ink);transform:rotate(-3deg);max-width:240px}
 .bubble b{color:var(--clay)}
-@media(max-width:980px){.presenter{display:none}}
-/* floating guide */
-.guide{position:fixed;right:18px;bottom:18px;z-index:80;display:flex;align-items:flex-end;gap:10px;max-width:min(340px,86vw);opacity:0;transform:translateY(24px);pointer-events:none;transition:.45s}
-.guide.show{opacity:1;transform:none}
-.guide img{width:74px;height:74px;object-fit:cover;object-position:top;border-radius:50%;border:3px solid #fffaf0;box-shadow:0 14px 30px rgba(23,37,29,.4);flex:none;animation:presentBob 4.5s ease-in-out infinite}
-.guide .say{background:#fffaf0;color:var(--ink);border:1px solid var(--line);border-radius:16px 16px 4px 16px;padding:11px 14px;font-size:.88rem;font-weight:600;box-shadow:0 16px 36px rgba(23,37,29,.28)}
-.guide .say b{color:var(--clay)}
-/* SINGLE-SHOT scrollytelling */
-.shot-seq{position:relative;height:430vh;margin-top:30px}
-.shot-sticky{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden}
-.shot-frame{position:relative;width:min(1180px,94vw);margin:auto;height:min(78vh,720px);border-radius:28px;overflow:hidden;box-shadow:0 44px 96px rgba(23,37,29,.38);background:var(--pine)}
+.sticker{position:absolute;z-index:3;bottom:26px;right:-4px;background:var(--pine);color:var(--paper);font-family:'JetBrains Mono',monospace;font-weight:700;font-size:.8rem;padding:10px 16px;border-radius:999px;transform:rotate(4deg);box-shadow:0 14px 28px rgba(24,38,32,.3)}
+/* marquee */
+.marquee{background:var(--pine);color:var(--paper);overflow:hidden;padding:16px 0;transform:rotate(-1.2deg) scale(1.02);margin:54px 0 10px}
+.track{display:flex;gap:44px;width:max-content;animation:scroll 24s linear infinite;font-family:Fraunces,serif;font-weight:900;font-size:1.35rem;white-space:nowrap}
+.track i{color:var(--amber);font-style:normal}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:76px 0 10px}
+.kicker{font-family:'JetBrains Mono',monospace;color:var(--clay);font-weight:700;letter-spacing:.15em;text-transform:uppercase;font-size:.82rem}
+h2{font-family:Fraunces,serif;font-size:clamp(2.2rem,5.4vw,3.6rem);font-weight:900;line-height:1.02;letter-spacing:-.02em;margin:10px 0 16px;color:var(--pine)}
+h2 em{font-style:italic;color:var(--clay)}
+.sub{color:#3d5045;max-width:760px;font-size:1.05rem;margin-bottom:34px}
+.reveal{opacity:0;transform:translateY(46px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.stat{border:1.5px solid var(--ink);border-radius:20px;padding:24px;text-align:center;background:#fffaf0;box-shadow:6px 6px 0 rgba(24,38,32,.9)}
+.stat b{font-family:Fraunces,serif;font-size:2.4rem;display:block;color:var(--clay)}
+.stat span{font-weight:600;color:#3d5045;font-size:.92rem}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{padding:10px 18px;border-radius:999px;background:#fffaf0;border:1.5px solid var(--ink);font-weight:700;font-size:.94rem;transition:.22s;cursor:default}
+.skill:hover{transform:translateY(-4px) rotate(-2deg);background:var(--clay);color:#fff;border-color:var(--clay);box-shadow:4px 4px 0 var(--ink)}
+/* project cards with mock screens */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:26px;perspective:1200px}
+.card{background:#fffaf0;border:1.5px solid var(--ink);border-radius:24px;overflow:hidden;box-shadow:8px 8px 0 rgba(24,38,32,.9);transform-style:preserve-3d;will-change:transform;transition:box-shadow .25s}
+.card:nth-child(odd){rotate:-.7deg}.card:nth-child(even){rotate:.7deg}
+.card:hover{box-shadow:14px 14px 0 var(--clay)}
+.screen{height:190px;position:relative;overflow:hidden;border-bottom:1.5px solid var(--ink)}
+.screen .bar{position:absolute;top:0;left:0;right:0;height:30px;background:rgba(255,250,240,.92);display:flex;align-items:center;gap:6px;padding:0 12px;border-bottom:1px solid var(--line);z-index:2}
+.screen .bar i{width:10px;height:10px;border-radius:50%}
+.screen .ui{position:absolute;inset:30px 0 0;padding:16px}
+.ui .row{height:13px;border-radius:7px;background:rgba(255,255,255,.55);margin-bottom:10px}
+.ui .pill{display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.9);font-size:.72rem;font-weight:800;margin:0 6px 8px 0;color:var(--pine)}
+.ui .big{font-family:Fraunces,serif;font-weight:900;font-size:1.7rem;color:#fff;line-height:1.1;text-shadow:0 2px 14px rgba(0,0,0,.3)}
+.wave-bars{display:flex;gap:4px;align-items:flex-end;height:56px;margin-top:12px}
+.wave-bars i{flex:1;background:rgba(255,255,255,.85);border-radius:4px;animation:eq 1.1s ease-in-out infinite alternate}
+@keyframes eq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.card .body{padding:24px 26px 28px}
+.card h3{font-family:Fraunces,serif;font-size:1.45rem;color:var(--pine);margin-bottom:8px}
+.card p{color:#3d5045;font-size:.97rem}
+.tech{margin-top:14px;font-family:'JetBrains Mono',monospace;font-size:.76rem;color:var(--clay);font-weight:700}
+.card a.more{display:inline-block;margin-top:12px;font-weight:800;color:var(--pine)}
+.card a.more:hover{color:var(--clay)}
+/* single-shot */
+.shot-seq{position:relative;height:430vh;margin-top:16px}
+.shot-sticky{position:sticky;top:0;height:100vh;display:flex;align-items:center}
+.shot-frame{position:relative;width:min(1220px,94vw);margin:auto;height:min(80vh,740px);border-radius:28px;overflow:hidden;border:1.5px solid var(--ink);box-shadow:12px 12px 0 rgba(24,38,32,.9);background:var(--pine)}
 .scene{position:absolute;inset:-6%;background-size:cover;background-position:center;opacity:0;will-change:transform,opacity}
-.scene .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,19,.08),rgba(14,26,19,.88) 86%)}
-.scene-cap{position:absolute;left:0;right:0;bottom:0;z-index:5;color:#f7f2e4;padding:42px;max-width:760px}
-@media(max-width:700px){.scene-cap{padding:26px 22px}}
+.scene .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,19,.05),rgba(14,26,19,.88) 86%)}
+.scene-cap{position:absolute;left:0;right:0;bottom:0;z-index:5;color:#f7f2e4;padding:44px;max-width:780px}
+@media(max-width:700px){.scene-cap{padding:28px 22px}}
 .scene-cap .no{font-family:'JetBrains Mono',monospace;color:#f0b27a;font-weight:700;letter-spacing:.16em;font-size:.8rem}
-.scene-cap h3{font-family:Fraunces,serif;font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.05;margin:8px 0 10px}
-.scene-cap p{color:#e8dfca;font-size:1.03rem}
+.scene-cap h3{font-family:Fraunces,serif;font-size:clamp(2rem,4.8vw,3.3rem);line-height:1.03;margin:8px 0 10px}
+.scene-cap p{color:#e8dfca;font-size:1.04rem}
 .shot-dots{position:absolute;right:26px;top:50%;transform:translateY(-50%);z-index:6;display:flex;flex-direction:column;gap:10px}
-.shot-dots i{width:9px;height:9px;border-radius:50%;background:rgba(244,238,225,.4);transition:.3s}
+.shot-dots i{width:9px;height:9px;border-radius:50%;background:rgba(246,239,224,.4);transition:.3s}
 .shot-dots i.on{background:#f0b27a;transform:scale(1.55)}
-.shot-hint{position:absolute;left:42px;top:30px;z-index:6;color:#f4eee1;font-family:'JetBrains Mono',monospace;font-size:.78rem;letter-spacing:.16em;font-weight:700;background:rgba(14,26,19,.45);padding:8px 14px;border-radius:999px;backdrop-filter:blur(6px)}
+.shot-hint{position:absolute;left:30px;top:26px;z-index:6;color:#f6efe0;font-family:'JetBrains Mono',monospace;font-size:.76rem;letter-spacing:.16em;font-weight:700;background:rgba(14,26,19,.5);padding:8px 14px;border-radius:999px}
+.panel{background:#fffaf0;border:1.5px solid var(--ink);border-radius:24px;padding:34px;box-shadow:8px 8px 0 rgba(24,38,32,.9)}
+.panel ul{margin:14px 0 0 20px;color:#3d5045}.panel li{margin-bottom:8px}
+.contact{background:var(--pine);color:var(--paper);text-align:center;padding:96px 24px 88px;margin-top:80px}
+.contact h2{color:var(--paper);font-size:clamp(2.6rem,6.5vw,4.4rem)}
+.contact h2 em{color:#f0b27a}
+.contact .sub{color:#d9e2d2;margin-inline:auto}
+.btn.light{border-color:var(--paper);color:var(--paper)}.btn.light:hover{background:var(--paper);color:var(--ink)}
+footer{background:var(--pine);color:#b9c8b4;text-align:center;padding:26px;border-top:1px solid rgba(246,239,224,.15);font-size:.92rem}
 </style>
 </head>
 <body>
 <div id="progress"></div>
 <nav><div class="in">
   <a class="logo" href="#">Abhishek<span>.</span></a>
-  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
   <a class="btn main" style="padding:9px 18px" href="Abhishek-Manoj-Resume.pdf" download>Resume ↓</a>
 </div></nav>
 
-<header class="hero wrap">
-  <div class="frame">
-    <div class="bgimg" data-parallax="0.16"></div><div class="shade"></div>
-    <div class="cap">
+<header class="hero">
+  <div class="ghost">SOFTWARE</div>
+  <div class="wrap hero-grid">
+    <div>
       <span class="badge"><span class="dot"></span> Open to Software Engineer / Python Developer roles</span>
-      <div class="hero-row">
-        <div>
-          <h1>Abhishek <em>Manoj</em></h1>
-          <div class="role" id="role"></div>
-          <p>I build business software that real teams use every day — CRM, HRMS, TAT tracking, doctor voice-feedback and stock systems — plus AI/LLM and data projects. Kothamangalam, Kerala · remote worldwide · open to relocation.</p>
-          <div class="btns">
-            <a class="btn main" href="#projects">View My Work →</a>
-            <a class="btn light" href="Abhishek-Manoj-Resume.pdf" download>Download Resume</a>
-            <a class="btn light" href="https://www.linkedin.com/in/abhishek-manoj-918495448/" target="_blank">LinkedIn</a>
-            <a class="btn light" href="https://github.com/abhishek-manoj-dev" target="_blank">GitHub</a>
-          </div>
-        </div>
-        <div class="presenter"><div class="bubble" id="heroBubble">Hi! I'm <b>Abhishek</b> 👋<br>Scroll — I'll walk you through my work, frame by frame.</div><img src="character.jpg" alt="3D character of Abhishek Manoj explaining"></div>
+      <h1>Abhishek<span class="it">Manoj</span></h1>
+      <div class="role" id="role"></div>
+      <p>I build business software real teams use every day — CRM, HRMS, TAT tracking, doctor voice-feedback and stock systems — plus AI/LLM and data products. Kothamangalam, Kerala · remote worldwide · open to relocation.</p>
+      <div class="btns">
+        <a class="btn main" href="#projects">See My Work ↓</a>
+        <a class="btn" href="Abhishek-Manoj-Resume.pdf" download>Download Resume</a>
+        <a class="btn" href="https://www.linkedin.com/in/abhishek-manoj-918495448/" target="_blank">LinkedIn</a>
+        <a class="btn" href="https://github.com/abhishek-manoj-dev" target="_blank">GitHub</a>
       </div>
     </div>
-  </div>
-</header>
-
-<svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
-  <path d="M-60,55 C180,10 360,95 600,55 C840,15 1020,95 1260,55 C1380,35 1460,60 1520,50 L1520,95 L-60,95 Z" fill="#ece2cd" opacity=".75"/>
-  <path d="M-60,68 C200,28 420,100 660,66 C900,32 1080,100 1300,66 C1400,50 1470,70 1520,62 L1520,95 L-60,95 Z" fill="#e3d5b8" opacity=".8"/>
-</svg>
-
-
-<div class="wrap"><div class="strip-label" style="margin-top:34px">🎬 One continuous shot — keep scrolling, the camera moves</div></div>
-<div class="shot-seq" id="shotSeq">
-  <div class="shot-sticky">
-    <div class="shot-frame" id="shotFrame">
-      <div class="shot-hint">● SINGLE SHOT · SCROLL</div>
-      <div class="shot-dots" id="shotDots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+    <div class="char-zone">
+      <div class="blob"></div>
+      <div class="bubble">Hi! I'm <b>Abhishek</b> 👋<br>Let me show you what I build.</div>
+      <img src="character.jpg" alt="3D character of Abhishek Manoj explaining">
+      <div class="sticker">PYTHON · AI · DATA</div>
     </div>
   </div>
-</div>
-<div class="strip-zone wrap">
-  <div class="strip-label">🎬 The work, frame by frame</div>
-  <div class="strip" id="strip"></div>
-</div>
+  <div class="marquee"><div class="track" id="track"></div></div>
+</header>
 
 <div class="wrap">
   <div class="stats">
@@ -187,76 +154,66 @@ footer{background:var(--pine);color:#d9e2d2;padding:30px 22px;text-align:center;
     <div class="stat reveal"><b data-count="20">0</b><span>Technologies</span></div>
     <div class="stat reveal"><b>7.24</b><span>B.Tech CGPA</span></div>
   </div>
+</div>
 
-  <section id="about" class="reveal">
-    <div class="kicker">01 · About</div>
-    <h2>Software that solves<br><em>real business problems</em></h2>
-    <p class="sub">Computer Science graduate with 1 year of professional experience as a Software Engineer / Graduate Apprentice at <a href="https://www.dentcaredental.com/" target="_blank" style="color:var(--clay);font-weight:700">DentCare Dental Lab Pvt. Ltd.</a> I work across the full lifecycle — requirements, database design, coding, testing, deployment and enhancements — building Python applications with MSSQL and Waitress, Flutter/Kotlin mobile apps, and AI features like real-time transcription and RAG document Q&amp;A.</p>
+<section id="work">
+  <div class="wrap">
+    <div class="kicker reveal">🎬 One continuous shot</div>
+    <h2 class="reveal">Keep scrolling.<br><em>The camera moves.</em></h2>
+  </div>
+  <div class="shot-seq" id="shotSeq">
+    <div class="shot-sticky">
+      <div class="shot-frame" id="shotFrame">
+        <div class="shot-hint">● SINGLE SHOT · SCROLL</div>
+        <div class="shot-dots" id="shotDots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section id="projects">
+    <div class="kicker reveal">Selected Work</div>
+    <h2 class="reveal">Projects I'm <em>proud of</em></h2>
+    <p class="sub reveal">Workplace systems built at DentCare, plus open-source work on GitHub.</p>
+    <div class="grid" id="cards"></div>
   </section>
 
-  <section id="skills" class="reveal">
-    <div class="kicker">02 · Skills</div><h2>My <em>tech stack</em></h2>
+  <section id="about" class="reveal">
+    <div class="kicker">About</div>
+    <h2>Engineer first.<br><em>Problem-solver always.</em></h2>
+    <p class="sub">Computer Science graduate with 1 year of professional experience as a Software Engineer / Graduate Apprentice at <a href="https://www.dentcaredental.com/" target="_blank" style="color:var(--clay);font-weight:700">DentCare Dental Lab Pvt. Ltd.</a> Full lifecycle — requirements, database design, coding, testing, deployment, enhancements. Python applications with MSSQL and Waitress, Flutter/Kotlin mobile apps, and AI features like real-time transcription and RAG document Q&amp;A.</p>
     <div class="skills">
       <span class="skill">Python</span><span class="skill">Django</span><span class="skill">Flask</span><span class="skill">REST APIs</span>
       <span class="skill">JavaScript</span><span class="skill">React.js</span><span class="skill">HTML &amp; CSS</span><span class="skill">Flutter</span>
-      <span class="skill">Kotlin</span><span class="skill">Microsoft SQL Server</span><span class="skill">MySQL</span><span class="skill">SQL</span>
-      <span class="skill">Pandas</span><span class="skill">Power BI</span><span class="skill">Excel</span><span class="skill">LLM Integration</span>
-      <span class="skill">RAG Systems</span><span class="skill">Speech-to-Text</span><span class="skill">Git &amp; GitHub</span><span class="skill">Waitress</span><span class="skill">Java</span>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="kicker reveal">03 · Projects</div><h2 class="reveal">Featured <em>work</em></h2>
-    <p class="sub reveal">Workplace systems built at DentCare, plus open-source projects on GitHub.</p>
-    <div class="grid">
-      <div class="card reveal"><span class="icon">🎙️</span><h3>Recorio — Doctor Voice Feedback</h3><p>Mobile app that records doctors' voice feedback and transcribes it in real time. Editable drafts saved case-wise under each doctor, with file and photo uploads.</p><div class="tech">PYTHON · FLUTTER · SPEECH-TO-TEXT · REST</div></div>
-      <div class="card reveal"><span class="icon">🦷</span><h3>Implant Component Picker</h3><p>Identifies scanbody, analogue and abutment, checks store availability, maps components to job cards, generates the doctor draft, and gives overall stock analysis.</p><div class="tech">PYTHON · MSSQL · HTML/CSS/JS · WAITRESS</div></div>
-      <div class="card reveal"><span class="icon">🤝</span><h3>Client Nest — CRM Tracker</h3><p>CRM workflow monitoring with department-wise visibility, status tracking and operational follow-up.</p><div class="tech">PYTHON · FLASK · SQL</div><a class="more" href="https://github.com/abhishek-manoj-dev/crm-workflow-tracker" target="_blank">View on GitHub →</a></div>
-      <div class="card reveal"><span class="icon">👥</span><h3>EM Tracker — HRMS</h3><p>Employee records and movements: section transfers, long leave, TRF and satellite transfers, integrated with a Kotlin mobile app.</p><div class="tech">PYTHON · KOTLIN · MSSQL</div><a class="more" href="https://github.com/abhishek-manoj-dev/employee-management-system" target="_blank">View on GitHub →</a></div>
-      <div class="card reveal"><span class="icon">⏱️</span><h3>M Flow — TAT &amp; Delay Tracker</h3><p>Section-wise delay tracking, work exceeding TAT, and delay history for recurring-delay analysis.</p><div class="tech">PYTHON · SQL · ANALYTICS</div><a class="more" href="https://github.com/abhishek-manoj-dev/tat-delay-tracker" target="_blank">View on GitHub →</a></div>
-      <div class="card reveal"><span class="icon">🤖</span><h3>RAG Document Q&amp;A</h3><p>Retrieval-augmented generation answering questions from documents with sources — chunking, retrieval, context building, generation.</p><div class="tech">PYTHON · LLM · RAG · NLP</div><a class="more" href="https://github.com/abhishek-manoj-dev/rag-document-qa" target="_blank">View on GitHub →</a></div>
-      <div class="card reveal"><span class="icon">⚡</span><h3>Django Task API</h3><p>REST API with Django REST Framework: serializers, viewsets, owner-only access and filtering.</p><div class="tech">PYTHON · DJANGO · DRF · REST API</div><a class="more" href="https://github.com/abhishek-manoj-dev/django-task-api" target="_blank">View on GitHub →</a></div>
-      <div class="card reveal"><span class="icon">📊</span><h3>Sales Data Analysis</h3><p>Cleaning sales data and answering business questions with Pandas: revenue, top products, best regions, monthly trends.</p><div class="tech">PYTHON · PANDAS · DATA ANALYTICS</div><a class="more" href="https://github.com/abhishek-manoj-dev/sales-data-analysis" target="_blank">View on GitHub →</a></div>
-      <div class="card reveal"><span class="icon">👁️</span><h3>Indoor Object Detection</h3><p>Computer-vision app using YOLO with voice feedback (gTTS) and distance calculation to locate misplaced indoor objects.</p><div class="tech">PYTHON · YOLO · gTTS · COMPUTER VISION</div></div>
-    </div>
-  </section>
-
-  <section id="experience" class="reveal">
-    <div class="kicker">04 · Experience</div><h2>Where I <em>work</em></h2>
-    <div class="cine">
-      <div class="bgimg" data-parallax="0.13" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2000&auto=format&fit=crop')"></div>
-      <div class="shade"></div>
-      <div class="cap">
-        <h3>Software Engineer / Graduate Apprentice<br>DentCare Dental Lab Pvt. Ltd.</h3>
-        <p><em>Muvattupuzha, Kerala, India · 1 year</em></p>
-        <ul>
-          <li>Internal business applications across the full lifecycle — requirements to deployment.</li>
-          <li>Python web apps with HTML/CSS/JavaScript, MSSQL databases and Waitress serving.</li>
-          <li>Digitised CRM, HRMS/employee-record and TAT workflows.</li>
-          <li>Employee Master integrated with a Kotlin mobile application.</li>
-          <li>Recorio (doctor voice feedback) and Implant Component Picker (stock/job cards).</li>
-        </ul>
-      </div>
+      <span class="skill">Kotlin</span><span class="skill">SQL Server</span><span class="skill">MySQL</span><span class="skill">Pandas</span>
+      <span class="skill">Power BI</span><span class="skill">LLM Integration</span><span class="skill">RAG Systems</span><span class="skill">Speech-to-Text</span>
+      <span class="skill">Git &amp; GitHub</span><span class="skill">Waitress</span><span class="skill">Java</span>
     </div>
   </section>
 
   <section class="reveal">
-    <div class="kicker">05 · Education</div><h2>Education &amp; <em>certifications</em></h2>
+    <div class="kicker">Experience &amp; Education</div>
+    <h2>Where I <em>work &amp; learned</em></h2>
     <div class="panel">
-      <p><strong>B.Tech — Computer Science and Engineering</strong><br>
-      <a href="https://jaibharathengg.com/" target="_blank" style="color:var(--clay);font-weight:700">Jaibharath College of Management and Engineering Technology</a>, Perumbavoor (KTU) · 2021–2025 · CGPA 7.24</p>
-      <p style="margin-top:14px;color:#44564a"><strong style="color:var(--ink)">Certifications:</strong> Data Science Internship (Futura Labs) · Machine Learning (NIT Calicut) · Backend Web Development Workshop · MATLAB Workshop</p>
+      <h3 style="font-family:Fraunces,serif;font-size:1.5rem;color:var(--pine)">Software Engineer / Graduate Apprentice — DentCare Dental Lab Pvt. Ltd.</h3>
+      <p style="color:#3d5045"><em>Muvattupuzha, Kerala · 1 year</em></p>
+      <ul>
+        <li>Internal business applications across the full lifecycle.</li>
+        <li>Digitised CRM, HRMS/employee-record and TAT workflows.</li>
+        <li>Employee Master integrated with a Kotlin mobile app.</li>
+        <li>Recorio (doctor voice feedback) and Implant Component Picker (stock/job cards).</li>
+      </ul>
+      <p style="margin-top:20px"><strong>B.Tech — Computer Science</strong>, <a href="https://jaibharathengg.com/" target="_blank" style="color:var(--clay);font-weight:700">Jaibharath College</a> (KTU) · 2021–2025 · CGPA 7.24</p>
+      <p style="color:#3d5045;margin-top:8px"><strong>Certifications:</strong> Data Science Internship (Futura Labs) · Machine Learning (NIT Calicut) · Backend Web Development · MATLAB</p>
     </div>
   </section>
 </div>
 
-<svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" style="margin-top:60px">
-  <path d="M-60,55 C180,10 360,95 600,55 C840,15 1020,95 1260,55 C1380,35 1460,60 1520,50 L1520,95 L-60,95 Z" fill="#1d3b2a"/>
-</svg>
-<section class="contact reveal" id="contact" style="background:var(--pine);color:#f4eee1;margin-top:-2px">
-  <div class="kicker" style="color:#f0b27a">06 · Contact</div>
-  <h2 style="color:#f4eee1">Let's build something<br><em style="color:#f0b27a">great together</em></h2>
-  <p class="sub" style="margin-inline:auto;color:#d9e2d2">Open to Software Engineer / Python Developer roles — remote worldwide, and relocation abroad.</p>
+<section class="contact" id="contact">
+  <div class="kicker" style="color:#f0b27a">Contact</div>
+  <h2>Let's build something<br><em>great together</em></h2>
+  <p class="sub">Open to Software Engineer / Python Developer roles — remote worldwide, and relocation abroad.</p>
   <div class="btns" style="justify-content:center">
     <a class="btn main" href="mailto:abhishekedasseriyil@gmail.com">abhishekedasseriyil@gmail.com</a>
     <a class="btn light" href="https://www.linkedin.com/in/abhishek-manoj-918495448/" target="_blank">LinkedIn</a>
@@ -265,118 +222,72 @@ footer{background:var(--pine);color:#d9e2d2;padding:30px 22px;text-align:center;
 </section>
 <footer>© 2026 Abhishek Manoj · Kothamangalam, Kerala, India</footer>
 
-
-<div class="guide" id="guide"><div class="say" id="guideSay">Let me show you around 👇</div><img src="character.jpg" alt="Abhishek guide character"></div>
 <script>
-// typing roles
-const roles=['Software Engineer','Python Developer','Django · Flask · Flutter','AI · LLM · RAG Builder','Data Analytics with SQL & Power BI'];
+// typing
+const roles=['> Software Engineer','> Python Developer','> Django · Flask · Flutter','> AI · LLM · RAG Builder','> Data Analytics — SQL & Power BI'];
 const el=document.getElementById('role');let ri=0,ci=0,del=false;
-(function type(){const w=roles[ri];el.textContent='> '+w.slice(0,ci);
-  if(!del&&ci<w.length){ci++;setTimeout(type,55)}
-  else if(!del){del=true;setTimeout(type,1700)}
-  else if(ci>0){ci--;setTimeout(type,28)}
-  else{del=false;ri=(ri+1)%roles.length;setTimeout(type,320)}})();
-// cinematic film strip frames
-const shots=[
- ['photo-1551434678-e076c223a692','Building business software','CRM · HRMS · TAT systems'],
- ['photo-1512941937669-90a1b58e7e9c','Recorio','Doctor voice feedback, transcribed live'],
- ['photo-1588776814546-1ffcf47267a5','Dental lab systems','Implant components & stock'],
- ['photo-1677442136019-21780ecad995','AI · LLM · RAG','Document Q&A with sources'],
- ['photo-1551288049-bebda4e38f71','Data analytics','SQL · Pandas · Power BI'],
- ['photo-1461749280684-dccba630e2f6','Clean code','Python · Django · REST APIs']];
-const strip=document.getElementById('strip');
-strip.innerHTML=shots.concat(shots).map(s=>
- '<figure class="shot"><img loading="lazy" src="https://images.unsplash.com/'+s[0]+'?q=80&w=900&auto=format&fit=crop" alt="'+s[1]+'"><figcaption>'+s[1]+'<small>'+s[2]+'</small></figcaption></figure>').join('');
-const frames=[...strip.children];
-// one continuous wave: strip drifts, each frame rides a sine wave
-let t0=performance.now();
-function animate(now){
-  const t=(now-t0)/1000;
-  const half=strip.scrollWidth/2;
-  const x=-((t*46)%half);
-  strip.style.transform='translateX('+x+'px)';
-  frames.forEach((f,i)=>{
-    const phase=t*1.7+i*0.85;
-    f.style.transform='translateY('+(Math.sin(phase)*17)+'px) rotate('+(Math.sin(phase)*2.6)+'deg)';
-  });
-  requestAnimationFrame(animate);
-}
-requestAnimationFrame(animate);
-// scroll: progress + cinematic parallax (single-shot camera drift)
-const px=[...document.querySelectorAll('[data-parallax]')];
-function onScroll(){
-  const h=document.documentElement;
-  document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
-  px.forEach(img=>{
-    const r=img.parentElement.getBoundingClientRect();
-    const off=(r.top+r.height/2-innerHeight/2)*parseFloat(img.dataset.parallax);
-    img.style.transform='translateY('+off+'px) scale(1.12)';
-  });
-}
-addEventListener('scroll',onScroll,{passive:true});onScroll();
-// reveal on scroll
-const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),(i%3)*110);io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(x=>io.observe(x));
-// counters
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
-  const end=+e.target.dataset.count;let n=0;const t=setInterval(()=>{n++;e.target.textContent=n+(end>1?'+':'');if(n>=end)clearInterval(t)},55)}),{threshold:.6});
-document.querySelectorAll('[data-count]').forEach(x=>cio.observe(x));
-// 3D tilt cards
-document.querySelectorAll('.card').forEach(c=>{
-  c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();
-    c.style.transform='rotateY('+(((e.clientX-r.left)/r.width-.5)*11)+'deg) rotateX('+((.5-(e.clientY-r.top)/r.height)*11)+'deg) translateY(-6px)'});
-  c.addEventListener('mouseleave',()=>c.style.transform='')});
-
-// ===== SINGLE-SHOT sequence: camera glides scene to scene as you scroll =====
+(function type(){const w=roles[ri];el.textContent=w.slice(0,ci);
+ if(!del&&ci<w.length){ci++;setTimeout(type,52)}
+ else if(!del){del=true;setTimeout(type,1700)}
+ else if(ci>0){ci--;setTimeout(type,26)}
+ else{del=false;ri=(ri+1)%roles.length;setTimeout(type,300)}})();
+// marquee
+const words=['PYTHON','DJANGO','FLASK','FLUTTER','REACT','SQL SERVER','POWER BI','LLM','RAG','REST APIs','PANDAS','KOTLIN'];
+document.getElementById('track').innerHTML=words.concat(words).map(w=>'<span>'+w+' <i>✦</i></span>').join('');
+// project cards with designed mock screens
+const projects=[
+ {t:'Recorio — Doctor Voice Feedback',d:'Records doctors\u2019 voice feedback and transcribes in real time. Editable drafts saved case-wise under each doctor, with file uploads.',tech:'PYTHON · FLUTTER · SPEECH-TO-TEXT',bg:'linear-gradient(135deg,#1d3b2a,#3f7a52)',ui:'<div class="big">🎙️ Listening…</div><div class="wave-bars">'+'<i style="height:70%"></i>'.repeat(14)+'</div>'},
+ {t:'Implant Component Picker',d:'Identifies scanbody, analogue and abutment, checks store stock, maps components to job cards, doctor draft + stock analysis.',tech:'PYTHON · MSSQL · WAITRESS',bg:'linear-gradient(135deg,#c05621,#e9a13b)',ui:'<span class="pill">Scanbody ✓ In stock</span><span class="pill">Analogue ✓</span><span class="pill">Abutment ✓</span><div class="row" style="width:72%"></div><div class="row" style="width:52%"></div>'},
+ {t:'Client Nest — CRM Tracker',d:'CRM workflow monitoring with department-wise visibility, status tracking and operational follow-up.',tech:'PYTHON · FLASK · SQL',bg:'linear-gradient(135deg,#274156,#4a7a96)',ui:'<span class="pill">New</span><span class="pill">In Progress</span><span class="pill">Done ✓</span><div class="row" style="width:84%"></div><div class="row" style="width:64%"></div>',link:'https://github.com/abhishek-manoj-dev/crm-workflow-tracker'},
+ {t:'EM Tracker — HRMS',d:'Employee records and movements: transfers, long leave, TRF, satellite transfers — with Kotlin mobile integration.',tech:'PYTHON · KOTLIN · MSSQL',bg:'linear-gradient(135deg,#5b3a6e,#9a6bb5)',ui:'<div class="big">👥 Employee Master</div><div class="row" style="width:76%;margin-top:14px"></div><div class="row" style="width:58%"></div>',link:'https://github.com/abhishek-manoj-dev/employee-management-system'},
+ {t:'M Flow — TAT & Delay Tracker',d:'Section-wise delay tracking, work exceeding TAT, and delay history for recurring-delay analysis.',tech:'PYTHON · SQL · ANALYTICS',bg:'linear-gradient(135deg,#8a3324,#c96f4a)',ui:'<div class="big">⏱️ TAT: 96% on time</div><div class="row" style="width:88%;margin-top:14px"></div><div class="row" style="width:44%"></div>',link:'https://github.com/abhishek-manoj-dev/tat-delay-tracker'},
+ {t:'RAG Document Q&A',d:'Retrieval-augmented generation answering from documents with sources — chunking, retrieval, context, generation.',tech:'PYTHON · LLM · RAG',bg:'linear-gradient(135deg,#14342b,#2e7d6b)',ui:'<span class="pill">Q: What does the policy say?</span><div class="row" style="width:90%"></div><div class="row" style="width:70%"></div><span class="pill">Source: page 4 ✓</span>',link:'https://github.com/abhishek-manoj-dev/rag-document-qa'},
+ {t:'Django Task API',d:'REST API with Django REST Framework: serializers, viewsets, owner-only access and filtering.',tech:'PYTHON · DJANGO · DRF',bg:'linear-gradient(135deg,#0c4b33,#44b78b)',ui:'<div class="big" style="font-family:JetBrains Mono,monospace;font-size:1.15rem">GET /api/tasks/ → 200 ✓</div><div class="row" style="width:66%;margin-top:16px"></div>',link:'https://github.com/abhishek-manoj-dev/django-task-api'},
+ {t:'Sales Data Analysis',d:'Pandas analysis answering business questions: revenue, top products, best regions, monthly trends.',tech:'PYTHON · PANDAS · ANALYTICS',bg:'linear-gradient(135deg,#7a4a12,#d99a35)',ui:'<div class="big">📊 Revenue ↑ 18%</div><div class="wave-bars">'+'<i style="height:60%"></i>'.repeat(10)+'</div>',link:'https://github.com/abhishek-manoj-dev/sales-data-analysis'},
+ {t:'Indoor Object Detection',d:'YOLO computer vision with voice feedback (gTTS) and distance calculation to locate misplaced objects.',tech:'PYTHON · YOLO · gTTS',bg:'linear-gradient(135deg,#333f50,#6b7f99)',ui:'<span class="pill">👁️ Keys detected — 1.2 m</span><div class="row" style="width:74%"></div><div class="row" style="width:50%"></div>'}];
+document.getElementById('cards').innerHTML=projects.map(p=>
+ '<article class="card reveal"><div class="screen" style="background:'+p.bg+'"><div class="bar"><i style="background:#e0655a"></i><i style="background:#e9a13b"></i><i style="background:#4c9a5f"></i></div><div class="ui">'+p.ui+'</div></div>'+
+ '<div class="body"><h3>'+p.t+'</h3><p>'+p.d+'</p><div class="tech">'+p.tech+'</div>'+
+ (p.link?'<a class="more" href="'+p.link+'" target="_blank">View on GitHub →</a>':'')+'</div></article>').join('');
+// single-shot scenes
 const scenes=[
- {img:'photo-1551434678-e076c223a692',no:'SCENE 01 · THE WORK',h:'Business software, used every day',p:'At DentCare I build the systems teams run on — CRM workflow tracking, HRMS, and TAT delay monitoring. One camera, one story: real problems, shipped software.'},
- {img:'photo-1512941937669-90a1b58e7e9c',no:'SCENE 02 · RECORIO',h:'Doctors speak. Recorio writes.',p:'A Flutter + Python mobile app recording doctor feedback and transcribing it in real time — editable drafts, saved case-wise under each doctor.'},
+ {img:'photo-1551434678-e076c223a692',no:'SCENE 01 · THE WORK',h:'Business software, used every day',p:'At DentCare I build the systems teams run on — CRM workflow tracking, HRMS, and TAT delay monitoring. Real problems, shipped software.'},
+ {img:'photo-1512941937669-90a1b58e7e9c',no:'SCENE 02 · RECORIO',h:'Doctors speak. Recorio writes.',p:'A Flutter + Python app recording doctor feedback and transcribing it in real time — editable drafts, saved case-wise under each doctor.'},
  {img:'photo-1588776814546-1ffcf47267a5',no:'SCENE 03 · IMPLANT PICKER',h:'Every component, accounted for',p:'Scanbody, analogue, abutment — checked against store stock, mapped to job cards, with a doctor draft and full stock analysis.'},
- {img:'photo-1677442136019-21780ecad995',no:'SCENE 04 · AI · LLM · RAG',h:'Documents that answer back',p:'RAG document Q&A with sources, LLM integration, and speech-to-text — AI features built into practical products, not demos.'},
+ {img:'photo-1677442136019-21780ecad995',no:'SCENE 04 · AI · LLM · RAG',h:'Documents that answer back',p:'RAG document Q&A with sources, LLM integration, and speech-to-text — AI built into practical products, not demos.'},
  {img:'photo-1551288049-bebda4e38f71',no:'SCENE 05 · DATA',h:'Numbers into decisions',p:'SQL Server, Pandas and Power BI — delay analysis, stock insight and dashboards that show where time and money go.'}];
 const frame=document.getElementById('shotFrame');
-scenes.forEach((sc,i)=>{
-  const d=document.createElement('div');d.className='scene';
-  d.style.backgroundImage="url('https://images.unsplash.com/"+sc.img+"?q=80&w=2000&auto=format&fit=crop')";
-  d.innerHTML='<div class="shade"></div>';frame.appendChild(d);sc.el=d;
-});
+scenes.forEach(sc=>{const d=document.createElement('div');d.className='scene';
+ d.style.backgroundImage="url('https://images.unsplash.com/"+sc.img+"?q=80&w=2000&auto=format&fit=crop')";
+ d.innerHTML='<div class="shade"></div>';frame.appendChild(d);sc.el=d});
 const cap=document.createElement('div');cap.className='scene-cap';frame.appendChild(cap);
-const dots=[...document.querySelectorAll('#shotDots i')];
-const seqEl=document.getElementById('shotSeq');
-let curScene=-1;
+const dots=[...document.querySelectorAll('#shotDots i')],seqEl=document.getElementById('shotSeq');
+let cur=-1;
 function shotUpdate(){
-  const r=seqEl.getBoundingClientRect();
-  const total=seqEl.offsetHeight-innerHeight;
-  const prog=Math.min(1,Math.max(0,-r.top/total));       // 0..1 through the shot
-  const pos=prog*(scenes.length-1);                        // continuous camera position
-  scenes.forEach((sc,i)=>{
-    const d=pos-i;                                          // distance from camera
-    const ad=Math.abs(d);
-    sc.el.style.opacity=ad>=1?0:1-ad;
-    // camera push-in + sideways glide = single moving shot feel
-    sc.el.style.transform='translateX('+(d*-7)+'%) scale('+(1.14-ad*0.1)+')';
-    sc.el.style.zIndex=10-Math.round(ad*5);
-  });
-  const idx=Math.round(pos);
-  if(idx!==curScene){curScene=idx;const sc=scenes[idx];
-    cap.innerHTML='<div class="no">'+sc.no+'</div><h3>'+sc.h+'</h3><p>'+sc.p+'</p>';
-    cap.animate([{opacity:0,transform:'translateY(26px)'},{opacity:1,transform:'none'}],{duration:650,easing:'cubic-bezier(.2,.7,.2,1)'});
-    dots.forEach((d,i)=>d.classList.toggle('on',i===idx));
-  }
-}
-addEventListener('scroll',shotUpdate,{passive:true});shotUpdate();
-// ===== guide character explains each section =====
-const guide=document.getElementById('guide'),say=document.getElementById('guideSay');
-const lines={about:'A quick word <b>about me</b> — 1 year building real systems at DentCare.',
- skills:'These are the tools I use <b>every day</b>. Python first, always.',
- projects:'My <b>featured work</b> — hover a card, it tilts in 3D.',
- experience:'Where I work now, and <b>what I shipped</b> there.',
- contact:'That\'s the tour! <b>Let\'s talk</b> — my email is right there.'};
-const gio=new IntersectionObserver(es=>es.forEach(e=>{
-  if(e.isIntersecting&&lines[e.target.id]){say.innerHTML=lines[e.target.id];guide.classList.add('show')}
-}),{threshold:.25});
-['about','skills','projects','experience','contact'].forEach(id=>{const n=document.getElementById(id);if(n)gio.observe(n)});
-addEventListener('scroll',()=>{if(scrollY<innerHeight*.55)guide.classList.remove('show')},{passive:true});
+ const r=seqEl.getBoundingClientRect(),total=seqEl.offsetHeight-innerHeight;
+ const prog=Math.min(1,Math.max(0,-r.top/total)),pos=prog*(scenes.length-1);
+ scenes.forEach((sc,i)=>{const d=pos-i,ad=Math.abs(d);
+  sc.el.style.opacity=ad>=1?0:1-ad;
+  sc.el.style.transform='translateX('+(d*-7)+'%) scale('+(1.14-ad*0.1)+')';
+  sc.el.style.zIndex=10-Math.round(ad*5)});
+ const idx=Math.round(pos);
+ if(idx!==cur){cur=idx;const sc=scenes[idx];
+  cap.innerHTML='<div class="no">'+sc.no+'</div><h3>'+sc.h+'</h3><p>'+sc.p+'</p>';
+  cap.animate([{opacity:0,transform:'translateY(26px)'},{opacity:1,transform:'none'}],{duration:650,easing:'cubic-bezier(.2,.7,.2,1)'});
+  dots.forEach((d,i)=>d.classList.toggle('on',i===idx))}}
+addEventListener('scroll',()=>{const h=document.documentElement;
+ document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+ shotUpdate()},{passive:true});shotUpdate();
+// reveal + counters + tilt
+const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),(i%3)*110);io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(x=>io.observe(x));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+ const end=+e.target.dataset.count;let n=0;const t=setInterval(()=>{n++;e.target.textContent=n+(end>1?'+':'');if(n>=end)clearInterval(t)},55)}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(x=>cio.observe(x));
+document.querySelectorAll('.card').forEach(c=>{
+ c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();
+  c.style.transform='rotateY('+(((e.clientX-r.left)/r.width-.5)*10)+'deg) rotateX('+((.5-(e.clientY-r.top)/r.height)*10)+'deg) translateY(-6px)'});
+ c.addEventListener('mouseleave',()=>c.style.transform='')});
 </script>
 </body>
 </html>
